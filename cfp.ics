@@ -64,6 +64,20 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:dcc2027-deadline@yuvallidany.github.io
+DTSTAMP:20261202T152042Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:DEADLINE: Digital Competition Conference 2027 (DCC '27)
+DESCRIPTION:Knight-Georgetown Institute\, Yale Tobin Center\, Princeton CITP (Feb 9–10 2027\, Washington\, DC) — final paper submission deadline\; extra weight given to AI-related work\nhttps://kgi.georgetown.edu/news/call-for-submissions-digital-competition-conference-2027/
+URL:https://kgi.georgetown.edu/news/call-for-submissions-digital-competition-conference-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CFP deadline approaching
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:res2027-deadline@yuvallidany.github.io
 DTSTAMP:20261026T174500Z
 DTSTART;VALUE=DATE:20270118
