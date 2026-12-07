@@ -8,20 +8,6 @@ X-WR-CALDESC:Submission deadlines from yuvallidany.github.io/cfp/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wopa2027-deadline@yuvallidany.github.io
-DTSTAMP:20260922T205815Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:DEADLINE: WoPA 2027 (Workshop on Platform Analytics)
-DESCRIPTION:Rady School of Management\, UC San Diego (Apr 2–3 2027\, San Diego\, CA) — submission deadline\nhttps://platformanalytics.org/
-URL:https://platformanalytics.org/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:CFP deadline approaching
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ftcmarketing2027-deadline@yuvallidany.github.io
 DTSTAMP:20261023T151522Z
 DTSTART;VALUE=DATE:20261211
