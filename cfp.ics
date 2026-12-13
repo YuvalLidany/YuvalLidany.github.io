@@ -120,6 +120,20 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:earie2027-deadline@yuvallidany.github.io
+DTSTAMP:20261213T042834Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:DEADLINE: EARIE 2027 (54th)
+DESCRIPTION:European Assoc. for Research in Industrial Economics\, University of Padua (Aug 26–28 2027\, Italy) — one paper per submitter\, full PDF papers only\; submissions open Jan 15 2027\; EARIE's pages give the close as Feb 28 or Mar 15\nhttps://earie.org/submit-a-paper-to-earie-2027/
+URL:https://earie.org/submit-a-paper-to-earie-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CFP deadline approaching
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:iioc2027-deadline@yuvallidany.github.io
 DTSTAMP:20261112T024246Z
 DTSTART;VALUE=DATE:20270123
