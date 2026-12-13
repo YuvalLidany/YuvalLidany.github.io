@@ -120,6 +120,20 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:beccle2027-deadline@yuvallidany.github.io
+DTSTAMP:20261213T042054Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:DEADLINE: BECCLE Competition Policy Conference 2027 (11th)
+DESCRIPTION:Bergen Center for Competition Law and Economics\, University of Bergen (Jun 3–4 2027\, Norway) — full paper preferred\, extended abstract accepted\; submit to beccle2027@uib.no\; no conference fee\nhttps://beccle.no/event/7967/
+URL:https://beccle.no/event/7967/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CFP deadline approaching
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:iioc2027-deadline@yuvallidany.github.io
 DTSTAMP:20261112T024246Z
 DTSTART;VALUE=DATE:20270123
