@@ -106,6 +106,20 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ames2027-deadline@yuvallidany.github.io
+DTSTAMP:20261216T021200Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:DEADLINE: AMES-E/SE 2027 (Econometric Society Asia Meeting, East and Southeast Asia)
+DESCRIPTION:Econometric Society Asia Meeting\, East and Southeast Asia\, Waseda University (Aug 3–5 2027\, Tokyo\, Japan) — one paper per person\; main submitter must be a Society member\; submit via Oxford Abstracts\nhttps://app.oxfordabstracts.com/stages/83841/submitter
+URL:https://app.oxfordabstracts.com/stages/83841/submitter
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CFP deadline approaching
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:earie2027-deadline@yuvallidany.github.io
 DTSTAMP:20261213T042834Z
 DTSTART;VALUE=DATE:20270228
