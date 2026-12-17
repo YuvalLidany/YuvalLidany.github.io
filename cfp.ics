@@ -22,6 +22,20 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:aitubingen2027-deadline@yuvallidany.github.io
+DTSTAMP:20261217T130800Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:DEADLINE: AI and the Future of the Economy (Tübingen)
+DESCRIPTION:University of Tübingen & CEPR (Apr 23–24 2027\, Tübingen AI Research Building\, Germany) — submission deadline\, submit via online form\nhttps://cepr.org/events/ai-and-future-economy-productivity-inequality-and-policy
+URL:https://cepr.org/events/ai-and-future-economy-productivity-inequality-and-policy
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CFP deadline approaching
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:nberlabor2027-deadline@yuvallidany.github.io
 DTSTAMP:20260921T131457Z
 DTSTART;VALUE=DATE:20270113
@@ -71,6 +85,20 @@ DTEND;VALUE=DATE:20270202
 SUMMARY:DEADLINE: CRESSE 2027 (21st)
 DESCRIPTION:Competition & Regulation Summer School and Conference (Jul 2–4 2027\, Minoa Palace Resort\, Chania\, Crete\, Greece) — submission deadline\nhttps://www.cresse.info/call-for-papers/
 URL:https://www.cresse.info/call-for-papers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CFP deadline approaching
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eeaesem2027-deadline@yuvallidany.github.io
+DTSTAMP:20261217T130800Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:DEADLINE: EEA-ESEM 2027 (European Economic Association & Econometric Society)
+DESCRIPTION:Prague University of Economics and Business / CERGE (Aug 23–27 2027\, Prague\, Czech Republic) — one paper per author to EEA sessions\, one to ES sessions; the same paper cannot go to both\nhttps://www.eea-esem-congresses.org/submit-your-paper
+URL:https://www.eea-esem-congresses.org/submit-your-paper
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:CFP deadline approaching
