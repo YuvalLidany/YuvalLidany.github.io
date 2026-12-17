@@ -97,8 +97,8 @@ DTSTAMP:20261217T130800Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:DEADLINE: EEA-ESEM 2027 (European Economic Association & Econometric Society)
-DESCRIPTION:Prague University of Economics and Business / CERGE (Aug 23–27 2027\, Prague\, Czech Republic) — one paper per author to EEA sessions\, one to ES sessions; the same paper cannot go to both\nhttps://www.eea-esem-congresses.org/submit-your-paper
-URL:https://www.eea-esem-congresses.org/submit-your-paper
+DESCRIPTION:Prague University of Economics and Business (VŠE) (Aug 23–27 2027\, Prague\, Czech Republic) — one paper to the ES sessions and one to the EEA sessions\, never the same paper\; full papers only\, no abstracts\nhttps://www.econometricsociety.org/regional-activities/schedule/2027/08/23/2027-European-Summer-Meeting-ESEM
+URL:https://www.econometricsociety.org/regional-activities/schedule/2027/08/23/2027-European-Summer-Meeting-ESEM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:CFP deadline approaching
